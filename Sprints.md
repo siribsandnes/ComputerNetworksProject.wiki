@@ -1,5 +1,7 @@
 The group has decided on weekly sprints and each sprint will be documented here. We have planned two weekly meetings, a short one on Tuesdays and a longer one on Thursdays. The Tuesday meetings will be spent planning the sprint and also documenting and reflecting on the previous sprint. The thursday meetings will be spent working on the issues and helping each other.
 
+Siri will be responsible for documenting the sprints.
+
 # Sprint 1 (18.10 - 24.10)
 
 ## Tasks
