@@ -2,7 +2,9 @@
 
 ## Tasks
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis vitae odio ornare, scelerisque lacus vitae, pretium neque. Cras consectetur dictum rhoncus. Nunc vulputate non odio aliquet posuere. Ut eget lorem quis enim aliquam vestibulum in quis enim. Suspendisse ullamcorper nibh at posuere facilisis. Proin vestibulum porta pulvinar. Quisque molestie turpis non euismod suscipit. Fusce nisi magna, euismod commodo mi quis, facilisis sollicitudin dui. Phasellus quis laoreet mauris, quis ornare ex. Sed viverra eros non purus rutrum dapibus. Nulla facilisi. Interdum et malesuada fames ac ante ipsum primis in faucibus. Nunc bibendum suscipit rutrum. Donec non venenatis nunc. Nullam interdum ac tellus vitae porttitor.
+For this week the main task will be individual research to acquire the necessary knowledge for this project. We have also created two first issues: Creating a description of the application and start working on a wireframe (sketch of the application).
+
+On the Tuesday meeting we decided what our project was going to be: An application to monitor the health and welfare of our indoor plants. We will probably use a moisture sensor and then create an application using javafx. 
 
 ## Reflection
 
