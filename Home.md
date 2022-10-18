@@ -1,5 +1,5 @@
-## Info:
+## Info
 This is the wiki page for the project in computer networks. This will be used for documentation of sprints and other resources.
  
-## Table of contents:
+## Table of contents
 1. [Sprints](https://github.com/siribsandnes/ComputerNetworksProject/wiki/Sprints#sprint-1-1810---2410)
