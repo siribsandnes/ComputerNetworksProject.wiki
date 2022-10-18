@@ -15,10 +15,10 @@ On the Tuesday meeting we decided what our project was going to be: An applicati
 
 ## Reflection
 
-1. Which of the tasks you managed to complete?
+1. Did we manage to complete all the tasks?
 2. What went well?
-3. What problems did you meet underway?
-4. How can you improve in the next sprint?
+3. Any problems?
+4. Improvements?
 
 # Sprint 2 (25.10 - 31.10)
 
@@ -28,7 +28,11 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis vitae odio ornare,
 
 ## Reflection
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis vitae odio ornare, scelerisque lacus vitae, pretium neque. Cras consectetur dictum rhoncus. Nunc vulputate non odio aliquet posuere. Ut eget lorem quis enim aliquam vestibulum in quis enim. Suspendisse ullamcorper nibh at posuere facilisis. Proin vestibulum porta pulvinar. Quisque molestie turpis non euismod suscipit. Fusce nisi magna, euismod commodo mi quis, facilisis sollicitudin dui. Phasellus quis laoreet mauris, quis ornare ex. Sed viverra eros non purus rutrum dapibus. Nulla facilisi. Interdum et malesuada fames ac ante ipsum primis in faucibus. Nunc bibendum suscipit rutrum. Donec non venenatis nunc. Nullam interdum ac tellus vitae porttitor.
+1. Did we manage to complete all the tasks?
+2. What went well?
+3. Any problems?
+4. Improvements?
+
 
 # Sprint 3 (01.11 - 07.10)
 
@@ -38,4 +42,7 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis vitae odio ornare,
 
 ## Reflection
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis vitae odio ornare, scelerisque lacus vitae, pretium neque. Cras consectetur dictum rhoncus. Nunc vulputate non odio aliquet posuere. Ut eget lorem quis enim aliquam vestibulum in quis enim. Suspendisse ullamcorper nibh at posuere facilisis. Proin vestibulum porta pulvinar. Quisque molestie turpis non euismod suscipit. Fusce nisi magna, euismod commodo mi quis, facilisis sollicitudin dui. Phasellus quis laoreet mauris, quis ornare ex. Sed viverra eros non purus rutrum dapibus. Nulla facilisi. Interdum et malesuada fames ac ante ipsum primis in faucibus. Nunc bibendum suscipit rutrum. Donec non venenatis nunc. Nullam interdum ac tellus vitae porttitor.
+1. Did we manage to complete all the tasks?
+2. What went well?
+3. Any problems?
+4. Improvements?
