@@ -4,7 +4,10 @@ The group has decided on weekly sprints and each sprint will be documented here.
 
 ## Tasks
 
-For this week the main task will be individual research to acquire the necessary knowledge for this project. We have also created two first issues: Creating a description of the application and start working on a wireframe (sketch of the application).
+For this week the main task will be individual research to acquire the necessary knowledge for this project. We have also created two first issues: 
+
+1. Creating a description of the application 
+2. Start working on a wireframe (sketch of the application)
 
 On the Tuesday meeting we decided what our project was going to be: An application to monitor the health and welfare of our indoor plants. We will probably use a moisture sensor and then create an application using javafx. 
 
