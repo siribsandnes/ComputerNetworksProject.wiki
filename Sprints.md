@@ -38,11 +38,20 @@ Due to illness we did not have any meetings this week and decided to take a "wee
 
 ## Tasks
 
-This week we decided to build an application using JavaFX, instead of making a website. Most members of the group felt like we had more knowledge about it, so that was the choice we ended up taking. This week we also
+This week we wanted to make a final decision on whether we should build a website, or an application using JavaFX, and aimed to finish the design sketches and wireframes for our project. We also planned to test the sensor in our group meeting.
 
 ## Reflection
 
 1. Did we manage to complete all the tasks?
+Yes, we decided on building an application using JavaFX.
+We also more or less finished the wireframes for the application.
+
 2. What went well?
+Sensor worked well when we tested it in the soil of an actual plant.
+Managed to reach our goals for the week.
+
 3. Any problems?
+No.
+
 4. Improvements?
+No.
