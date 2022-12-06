@@ -115,3 +115,23 @@ No.
 
 4. Improvements?
 No.
+
+# Sprint 7 (29.11 - 05.12)
+
+## Tasks
+
+....
+
+## Reflection
+
+1. Did we manage to complete all the tasks?
+....
+
+2. What went well?
+.....
+
+3. Any problems?
+No.
+
+4. Improvements?
+No.
