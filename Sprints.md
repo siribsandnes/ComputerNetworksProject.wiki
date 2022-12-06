@@ -55,3 +55,63 @@ No.
 
 4. Improvements?
 No.
+
+# Sprint 4 (08.11 - 14.11)
+
+## Tasks
+
+This week we aimed to start setting up our report for the project, and to start adding the introduction and description for our application. We also wanted to add some theory about the sensor node in our project.
+
+## Reflection
+
+1. Did we manage to complete all the tasks?
+Yes, we set up a template for the report, and filled in what we intended to write this week.
+
+2. What went well?
+We feel like after this week we have a clearer picture of what our report should consist of, and know what we need to add to it later.
+
+3. Any problems?
+No.
+
+4. Improvements?
+No.
+
+# Sprint 5 (15.11 - 21.11)
+
+## Tasks
+
+This week we set out to do some research on video editing and styles, what do we want our video to look like? We also aimed to start planning what we should include in our video, and start writing a script for it.
+
+## Reflection
+
+1. Did we manage to complete all the tasks?
+The tasks we intended to complete this week was completed. We wrote a big part of the script for our video, and decided we wanted to make a powerpoint and add a voiceover to it. Also we want to include a demonstration video in the powerpoint, showing the results of our project.
+
+2. What went well?
+Gained perspective on what we need to include in our video, and through research gained some knowledge about video editing.
+
+3. Any problems?
+No.
+
+4. Improvements?
+No.
+
+# Sprint 6 (22.11 - 28.11)
+
+## Tasks
+
+....
+
+## Reflection
+
+1. Did we manage to complete all the tasks?
+....
+
+2. What went well?
+.....
+
+3. Any problems?
+No.
+
+4. Improvements?
+No.
