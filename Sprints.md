@@ -100,7 +100,7 @@ No.
 
 ## Tasks
 
-....
+No tasks except from reading for the exam.
 
 ## Reflection
 
