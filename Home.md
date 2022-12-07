@@ -3,4 +3,4 @@ This is the wiki page for the project in computer networks. This will be used fo
  
 # Table of contents
 1. [Sprints](https://github.com/siribsandnes/ComputerNetworksProject/wiki/Sprints#sprint-1-1810---2410)
-2. [Documentation]
+2. [Documentation] (https://github.com/siribsandnes/ComputerNetworksProject/wiki/Documentation)
