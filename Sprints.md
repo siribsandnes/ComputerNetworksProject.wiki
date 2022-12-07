@@ -120,18 +120,18 @@ No.
 
 ## Tasks
 
-....
+To complete the application and finish writing the report and create the video.
 
 ## Reflection
 
-1. Did we manage to complete all the tasks?
-....
+1. Did we manage to complete all the tasks? 
+Yes
 
-2. What went well?
-.....
+2. What went well? 
+We managed to complete all the tasks
 
 3. Any problems?
 No.
 
 4. Improvements?
-No.
+Yes. We should have started earlier to avoid so much work so close. 
